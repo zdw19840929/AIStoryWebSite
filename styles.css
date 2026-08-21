@@ -107,10 +107,10 @@ footer > a:last-child:hover {
 
 .hero {
   position: relative;
-  min-height: calc(100svh - var(--header-height) - 56px);
-  max-height: 880px;
+  min-height: 540px;
   overflow: hidden;
   border-bottom: 1px solid var(--line-soft);
+  background: #041813;
   isolation: isolate;
 }
 
@@ -124,27 +124,28 @@ footer > a:last-child:hover {
   z-index: -3;
   background-image: url("./assets/app-preview.png");
   background-repeat: no-repeat;
-  background-position: 76% 42%;
-  background-size: min(920px, 72vw) auto;
-  opacity: 0.6;
-  filter: saturate(0.78) brightness(0.7);
+  background-position: center 42%;
+  background-size: cover;
+  opacity: 0.14;
+  filter: saturate(0.66) brightness(0.58);
 }
 
 .hero-shade {
   z-index: -2;
-  background: rgba(8, 11, 13, 0.72);
+  background: rgba(3, 21, 16, 0.74);
 }
 
 .hero-content {
   position: relative;
   z-index: 2;
-  width: min(var(--content-width), calc(100% - 48px));
+  width: min(980px, calc(100% - 48px));
   margin: 0 auto;
-  padding: 116px 0 108px;
+  padding: 70px 0 92px;
+  text-align: center;
 }
 
 .hero-content > * {
-  max-width: 600px;
+  max-width: 980px;
 }
 
 .eyebrow,
@@ -181,23 +182,41 @@ h1 {
   letter-spacing: 0;
 }
 
-.hero-lead {
-  margin-bottom: 18px;
-  font-size: 30px;
-  line-height: 1.35;
-  font-weight: 800;
+.hero-slogan {
+  margin: 0;
+  font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+  font-size: 76px;
+  line-height: 1.18;
+  font-weight: 700;
+}
+
+.hero-slogan span,
+.hero-slogan strong {
+  display: block;
+}
+
+.hero-slogan em {
+  font-style: normal;
+}
+
+.hero-slogan strong {
+  color: #59e4aa;
+  font-size: 1.12em;
+  font-style: italic;
+  font-weight: 700;
 }
 
 .hero-copy {
-  margin-bottom: 30px;
+  margin: 24px auto 30px;
   color: #b9c3c6;
   font-size: 17px;
-  line-height: 1.8;
+  line-height: 1.75;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
 }
 
@@ -242,10 +261,19 @@ h1 {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
   margin-top: 20px;
   color: var(--muted);
   font-size: 12px;
+}
+
+.release-note strong {
+  color: var(--accent);
+}
+
+.workflow {
+  padding-top: 64px;
 }
 
 .release-note .dot {
@@ -253,27 +281,6 @@ h1 {
   height: 3px;
   border-radius: 50%;
   background: var(--faint);
-}
-
-.hero-preview {
-  position: absolute;
-  z-index: 1;
-  right: max(24px, calc((100% - var(--content-width)) / 2));
-  bottom: -54px;
-  width: min(720px, 62vw);
-  max-height: 470px;
-  overflow: hidden;
-  border: 1px solid #2f3c42;
-  border-radius: 8px 8px 0 0;
-  background: #06090b;
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.48);
-  opacity: 0.86;
-}
-
-.hero-preview img {
-  display: block;
-  width: 100%;
-  height: auto;
 }
 
 .section-band {
@@ -687,16 +694,11 @@ footer > a:last-child {
   }
 
   .hero {
-    min-height: 704px;
+    min-height: 620px;
   }
 
   .hero-content {
-    padding-top: 88px;
-  }
-
-  .hero-preview {
-    right: 24px;
-    width: min(700px, calc(100% - 48px));
+    padding-top: 76px;
   }
 
   .workflow-list {
@@ -751,31 +753,31 @@ footer > a:last-child {
   }
 
   .hero {
-    min-height: 644px;
+    min-height: 590px;
   }
 
   .hero-media {
-    background-position: center 78%;
-    background-size: 780px auto;
-    opacity: 0.42;
+    background-position: center;
+    background-size: auto 100%;
+    opacity: 0.12;
   }
 
   .hero-shade {
-    background: rgba(8, 11, 13, 0.8);
+    background: rgba(3, 21, 16, 0.8);
   }
 
   .hero-content {
     width: calc(100% - 36px);
-    padding: 66px 0 204px;
+    padding: 62px 0 72px;
   }
 
-  h1 {
-    margin-top: 20px;
-    font-size: 52px;
+  .hero-slogan {
+    font-size: 46px;
   }
 
-  .hero-lead {
-    font-size: 24px;
+  .hero-slogan span {
+    display: flex;
+    flex-direction: column;
   }
 
   .hero-copy {
@@ -788,13 +790,6 @@ footer > a:last-child {
 
   .button {
     width: 100%;
-  }
-
-  .hero-preview {
-    right: 18px;
-    bottom: -22px;
-    width: calc(100% - 36px);
-    max-height: 220px;
   }
 
   .section-band {

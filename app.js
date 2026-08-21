@@ -35,12 +35,6 @@ function currentPlatform() {
   return "windows";
 }
 
-function platformLabel(platform) {
-  if (platform === "mac-arm") return "下载 Apple 芯片版";
-  if (platform === "mac-intel") return "下载 Intel Mac 版";
-  return "下载 Windows 版";
-}
-
 function updateLinks() {
   document.querySelectorAll("[data-platform]").forEach((link) => {
     const platform = link.dataset.platform;
@@ -51,8 +45,8 @@ function updateLinks() {
 
   const preferred = currentPlatform();
   const primary = document.querySelector("#primary-download");
-  primary.href = platformLinks[preferred] || releasePage;
-  primary.textContent = platformLabel(preferred);
+  primary.href = platformLinks.windows || releasePage;
+  primary.textContent = "立即下载 Windows";
   primary.target = "_blank";
   primary.rel = "noreferrer";
 
