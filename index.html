@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="AI Story 是一款面向 Windows 与 macOS 的本地 AI 短视频创作工作台。"
+    />
+    <meta name="theme-color" content="#080b0d" />
+    <title>AI Story - 本地 AI 短视频创作工作台</title>
+    <link rel="icon" type="image/png" href="./assets/ai-story-icon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="AI Story 首页">
+        <img src="./assets/ai-story-icon.png" alt="" />
+        <span>AI Story</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#workflow">工作流</a>
+        <a href="#download">下载</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <a
+        class="header-link"
+        href="https://github.com/zdw19840929/AIStory"
+        target="_blank"
+        rel="noreferrer"
+      >
+        GitHub
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span></span> Windows 与 macOS 桌面应用</div>
+          <h1 id="hero-title">AI Story</h1>
+          <p class="hero-lead">把一段文案，变成一条可编辑的视频生产线。</p>
+          <p class="hero-copy">
+            文案改写、影视分镜、绘图提示词、批量生图、TTS 配音与剪映草稿，都在一个本地工作台里完成。
+          </p>
+          <div class="hero-actions">
+            <a
+              id="primary-download"
+              class="button button-primary"
+              href="https://github.com/zdw19840929/AIStory/releases/latest"
+            >
+              获取最新版
+            </a>
+            <a
+              class="button button-secondary"
+              href="https://github.com/zdw19840929/AIStory/releases"
+              target="_blank"
+              rel="noreferrer"
+            >
+              查看全部版本
+            </a>
+          </div>
+          <div class="release-note" aria-live="polite">
+            <span id="release-version">正在读取最新版本</span>
+            <span class="dot"></span>
+            <span>安装包由 GitHub Releases 提供</span>
+          </div>
+        </div>
+        <div class="hero-preview" aria-hidden="true">
+          <img src="./assets/app-preview.png" alt="" />
+        </div>
+      </section>
+
+      <section id="workflow" class="workflow section-band" aria-labelledby="workflow-title">
+        <div class="section-heading">
+          <span class="section-kicker">完整生产线</span>
+          <h2 id="workflow-title">从文字到剪映草稿，步骤清晰可控</h2>
+          <p>每一步都有产物、有状态，也可以编辑或从指定步骤重新执行。</p>
+        </div>
+        <ol class="workflow-list">
+          <li><span>01</span><strong>文案预审</strong><small>清理与校验</small></li>
+          <li><span>02</span><strong>智能改写</strong><small>标题与发布文案</small></li>
+          <li><span>03</span><strong>影视分镜</strong><small>按内容拆分镜头</small></li>
+          <li><span>04</span><strong>绘图提示词</strong><small>风格与一致性</small></li>
+          <li><span>05</span><strong>批量生图</strong><small>云端 AI 生成</small></li>
+          <li><span>06</span><strong>TTS 配音</strong><small>逐镜生成音频</small></li>
+          <li><span>07</span><strong>剪映草稿</strong><small>本地可编辑交付</small></li>
+        </ol>
+      </section>
+
+      <section id="download" class="downloads section-band" aria-labelledby="download-title">
+        <div class="section-heading compact">
+          <span class="section-kicker">桌面安装包</span>
+          <h2 id="download-title">选择你的平台</h2>
+          <p id="release-status">正在连接 GitHub Releases。</p>
+        </div>
+        <div class="download-grid">
+          <article class="download-card" data-download-card="windows">
+            <div class="platform-mark">WIN</div>
+            <div>
+              <h3>Windows</h3>
+              <p>Windows 10 / 11，64 位</p>
+            </div>
+            <a
+              class="button button-card"
+              data-platform="windows"
+              href="https://github.com/zdw19840929/AIStory/releases/latest"
+            >
+              下载 EXE
+            </a>
+          </article>
+          <article class="download-card" data-download-card="mac-arm">
+            <div class="platform-mark">M</div>
+            <div>
+              <h3>Mac Apple 芯片</h3>
+              <p>M1、M2、M3、M4 系列</p>
+            </div>
+            <a
+              class="button button-card"
+              data-platform="mac-arm"
+              href="https://github.com/zdw19840929/AIStory/releases/latest"
+            >
+              下载 DMG
+            </a>
+          </article>
+          <article class="download-card" data-download-card="mac-intel">
+            <div class="platform-mark">INTEL</div>
+            <div>
+              <h3>Mac Intel</h3>
+              <p>Intel 处理器机型</p>
+            </div>
+            <a
+              class="button button-card"
+              data-platform="mac-intel"
+              href="https://github.com/zdw19840929/AIStory/releases/latest"
+            >
+              下载 DMG
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="capabilities section-band" aria-labelledby="capabilities-title">
+        <div class="section-heading compact">
+          <span class="section-kicker">为持续创作而设计</span>
+          <h2 id="capabilities-title">素材在本地，AI 能力按需接入</h2>
+        </div>
+        <div class="capability-grid">
+          <article>
+            <span>01</span>
+            <h3>本地任务库</h3>
+            <p>任务、图片、音频和草稿分别归档，随时继续或回到任一步。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>自由配置模型</h3>
+            <p>LLM、绘图和 TTS 分开配置，按任务选择适合的模型与音色。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>可编辑的每一步</h3>
+            <p>分镜、提示词、图片和配音都不是黑盒结果，确认后再继续。</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>剪映草稿交付</h3>
+            <p>生成可继续编辑的剪映草稿，保留标题、字幕、配音和画面编排。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="faq section-band" aria-labelledby="faq-title">
+        <div class="section-heading compact">
+          <span class="section-kicker">常见问题</span>
+          <h2 id="faq-title">安装前需要知道的事</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>AI Story 会把任务数据上传到服务器吗？</summary>
+            <p>任务库和素材保存在本机。需要生成内容时，应用会直接调用你配置的云端 AI API。</p>
+          </details>
+          <details>
+            <summary>为什么下载按钮跳到了 GitHub Releases？</summary>
+            <p>当最新版本还没有对应平台的安装包时，页面会回退到版本列表，便于查看构建状态和历史版本。</p>
+          </details>
+          <details>
+            <summary>macOS 首次打开提示无法验证怎么办？</summary>
+            <p>在“系统设置 → 隐私与安全性”中确认打开。正式签名与公证完成后，此提示会进一步减少。</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top">
+        <img src="./assets/ai-story-icon.png" alt="" />
+        <span>AI Story</span>
+      </a>
+      <p>本地 AI 短视频创作工作台</p>
+      <a href="https://github.com/zdw19840929/AIStory/releases">版本与下载</a>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
