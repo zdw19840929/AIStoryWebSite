@@ -522,116 +522,17 @@ h1 {
 }
 
 .video-result-card {
+  margin: 0;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: var(--surface);
+  background: #ffffff;
 }
 
-.redacted-content {
-  min-height: 118px;
-  display: grid;
-  grid-template-columns: 92px 1fr;
-  align-items: center;
-  gap: 18px;
-  padding: 16px;
-  border-bottom: 1px solid var(--line-soft);
-}
-
-.redacted-cover {
-  position: relative;
-  width: 86px;
-  height: 86px;
-  overflow: hidden;
-  border-radius: 6px;
-  background: #d6b983;
-  filter: blur(7px);
-  transform: scale(1.08);
-}
-
-.redacted-cover::before,
-.redacted-cover::after,
-.redacted-cover span {
-  position: absolute;
+.video-result-card img {
   display: block;
-  content: "";
-  background: #5d3927;
-}
-
-.redacted-cover::before {
-  inset: 12px 16px 42px;
-}
-
-.redacted-cover::after {
-  inset: 50px 10px 12px;
-}
-
-.redacted-cover span {
-  inset: 31px 29px 25px;
-  background: #f1dfb9;
-}
-
-.redacted-cover.variant-two {
-  background: #c8d1bf;
-}
-
-.redacted-cover.variant-three {
-  background: #c2a47d;
-}
-
-.redacted-cover.variant-four {
-  background: #9ca88e;
-}
-
-.redacted-title {
-  display: flex;
-  flex-direction: column;
-  gap: 13px;
-  filter: blur(6px);
-}
-
-.redacted-title span {
-  width: 92%;
-  height: 16px;
-  border-radius: 4px;
-  background: #506067;
-}
-
-.redacted-title span:last-child {
-  width: 67%;
-  background: #354249;
-}
-
-.platform-metrics {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  margin: 0;
-  padding: 14px 10px;
-}
-
-.platform-metrics div {
-  min-width: 0;
-  padding: 0 8px;
-  border-right: 1px solid var(--line-soft);
-  text-align: center;
-}
-
-.platform-metrics div:last-child {
-  border-right: 0;
-}
-
-.platform-metrics dt {
-  color: var(--faint);
-  font-size: 11px;
-}
-
-.platform-metrics dd {
-  margin: 5px 0 0;
-  overflow-wrap: anywhere;
-  color: #e7eceb;
-  font-size: 14px;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
+  width: 100%;
+  height: auto;
 }
 
 .download-grid {
@@ -945,30 +846,6 @@ footer > a:last-child {
   .video-results-heading {
     align-items: flex-start;
     flex-direction: column;
-  }
-
-  .redacted-content {
-    grid-template-columns: 72px 1fr;
-    min-height: 100px;
-    gap: 14px;
-  }
-
-  .redacted-cover {
-    width: 66px;
-    height: 66px;
-  }
-
-  .platform-metrics {
-    padding-right: 4px;
-    padding-left: 4px;
-  }
-
-  .platform-metrics div {
-    padding: 0 4px;
-  }
-
-  .platform-metrics dd {
-    font-size: 12px;
   }
 
   .download-card {
